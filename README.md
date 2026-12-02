@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:P.Aabidh Mohamed** | | **Reg. No.:26002940** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:2/12/2026** | | **Batch / Section:260DJ121** | |
 
 ---
 AIM:To measure output voltage w.r.t the displacement of the core on the LVDT kit and
